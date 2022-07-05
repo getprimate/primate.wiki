@@ -1,7 +1,3 @@
-# Contributing to Primate
-
-Thank you for your interest in contributing to Primate! 
-
 There are several ways by which you can contribute to Primate, as a developer or even as regular user.
 The goal of this document is to provide a high level overview of how you can participate.
 
